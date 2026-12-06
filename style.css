@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #171717;
+  --text: #fff;
+  --outline: #7964d8;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, .home-nav a, .about-description, .about-footer, .simple-content p, .back-link {
+  color: white;
+  font-weight: 800;
+  -webkit-text-stroke: 1.5px var(--outline);
+  paint-order: stroke fill;
+  text-shadow: 2px 2px 0 var(--outline);
+}
+
+.home-header {
+  position: absolute;
+  top: 24px;
+  right: 5%;
+}
+
+.home-header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+}
+
+.home-main {
+  position: absolute;
+  left: 3%;
+  bottom: 35px;
+}
+
+.home-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.home-nav a {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  line-height: 1.15;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.home-nav a:hover, .back-link:hover {
+  color: #b7a9ff;
+  transform: translateX(7px);
+}
+
+.about-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 56px 20px 48px;
+  text-align: center;
+}
+
+.about-content {
+  width: min(100%, 620px);
+}
+
+.about-content h1 {
+  margin: 0 0 52px;
+  font-size: clamp(2rem, 4vw, 2.35rem);
+}
+
+.about-description {
+  margin: 0 auto 36px;
+  font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+  line-height: 1.05;
+}
+
+.cat-photo {
+  display: block;
+  width: min(100%, 423px);
+  height: auto;
+  margin: 0 auto 20px;
+}
+
+.about-footer {
+  margin: 0;
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+}
+
+.simple-page {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  text-align: center;
+}
+
+.simple-content h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.simple-content p, .back-link {
+	
+  font-size: 1.25rem;
+}
+
+.van {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  margin: 24px auto 0;
+}
+
+
+.back-link {
+  display: inline-block;
+  margin-top: 24px;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+@media (max-width: 500px) {
+  .about-page {
+    padding-top: 42px;
+  }
+
+  .about-content h1 {
+    margin-bottom: 38px;
+  }
+
+  .about-description {
+    margin-bottom: 28px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .home-main {
+    left: 5%;
+    bottom: 28px;
+  }
+}
